@@ -186,7 +186,7 @@ This project calculates reward points based on customer transactions.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/reward-calculator.git
+   https://github.com/vivekdsinghgithub/reward-calculator/tree/main/AssignmentProject
    ```
 
 2. Open project in IDE (Eclipse / IntelliJ)
